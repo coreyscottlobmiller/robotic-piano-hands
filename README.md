@@ -26,7 +26,8 @@ My assigned responsibilities were control and communication, song processing, co
 
 ## Demonstration Video
 
-[Watch the robotic piano in operation](images/robotic-piano-demonstration.mp4)
+[Watch the robotic piano in operation](images/robotic-piano-1-minute.mp4)
+
 
 
 ## Technical specifications
