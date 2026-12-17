@@ -18,6 +18,18 @@ The original two-hand concept evolved into a single moving six-finger assembly t
 ## My contribution
 
 My assigned responsibilities were control and communication, song processing, code development, software testing and debugging. My main focus was the embedded software and control-system aspects, including song scheduling, dynamic carriage positioning and the Wi-Fi song-selection interface. Programming, construction, troubleshooting and testing were collaborative activities across the team.
+## Physical Prototype and Demonstration
+
+![Robotic Piano Hands Prototype](images/robotic-piano-prototype.jpg)
+
+The completed physical prototype integrates a six-finger
+solenoid-actuated mechanism, linear motion system,
+ESP32 controllers and RS-485 communication.
+
+### Demonstration Video
+
+[Watch the physical prototype demonstration](images/robotic-piano-demonstration.mp4)
+
 
 ## Technical specifications
 
