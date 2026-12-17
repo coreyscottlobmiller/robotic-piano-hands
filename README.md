@@ -27,7 +27,15 @@ My assigned responsibilities were control and communication, song processing, co
 ## Demonstration Video
 
 
-https://github.com/user-attachments/assets/6e2349f8-ac5f-4709-ab32-3516127cc71f
+
+
+https://github.com/user-attachments/assets/69d9e5a8-ca27-49c3-a586-0ea8e5b611c2
+
+
+
+
+
+
 
 
 
