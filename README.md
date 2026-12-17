@@ -26,7 +26,9 @@ My assigned responsibilities were control and communication, song processing, co
 
 ## Demonstration Video
 
-[Watch the robotic piano in operation](images/robotic-piano-1-minute.mp4)
+
+https://github.com/user-attachments/assets/6e2349f8-ac5f-4709-ab32-3516127cc71f
+
 
 
 
